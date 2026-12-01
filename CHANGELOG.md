@@ -1,5 +1,20 @@
 # Changelog
 
+## 🚀 Release `@addon-core/storage` v0.8.7 (2026-12-01)
+
+
+### 📦 Dependencies
+
+* update dependencies ([e47feaa](https://github.com/addon-stack/storage/commit/e47feaa1ad2d43016059994e451b18ef2b22681a))
+
+
+
+
+
+### 🙌 Contributors
+
+- [Anjey Tsibylskij](https://github.com/atldays) (@atldays) — commits: 1
+
 ## 🚀 Release `@addon-core/storage` v0.8.6 (2026-11-16)
 
 
